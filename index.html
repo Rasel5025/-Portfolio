@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md Mozzam Hossain Rasel | Premium Portfolio</title>
+    <meta name="description" content="Professional portfolio of Md Mozzam Hossain Rasel. Discover my skills, projects, and services.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <!-- Boxicons for modern icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Background Animation Elements -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+    <div class="bg-shape shape-3"></div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <a href="#home" class="logo">
+            <div class="logo-svg-wrapper">
+                <svg viewBox="0 0 100 100" class="premium-logo-svg">
+                    <defs>
+                        <linearGradient id="grad1" x1="0%" y1="100%" x2="100%" y2="0%">
+                            <stop offset="0%" style="stop-color:#00e6ff;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#0055ff;stop-opacity:1" />
+                        </linearGradient>
+                        <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#ff007f;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#7000ff;stop-opacity:1" />
+                        </linearGradient>
+                        <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+                            <feGaussianBlur stdDeviation="3" result="blur" />
+                            <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                        </filter>
+                    </defs>
+                    
+                    <polygon points="50,5 90,25 90,75 50,95 10,75 10,25" fill="none" stroke="rgba(0, 230, 255, 0.1)" stroke-width="2" />
+                    <polygon points="50,5 90,25 90,75 50,95 10,75 10,25" fill="none" stroke="url(#grad2)" stroke-width="3" stroke-dasharray="150" stroke-dashoffset="0">
+                        <animate attributeName="stroke-dashoffset" values="300;0" dur="4s" repeatCount="indefinite" linear/>
+                    </polygon>
+                    
+                    <path d="M30,70 L30,40 L50,60 L70,40 L70,70" fill="none" stroke="url(#grad1)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+                    
+                    <circle cx="50" cy="22" r="4" fill="#00e6ff">
+                        <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite" />
+                    </circle>
+                </svg>
+            </div>
+            <span class="logo-text">Mozzam<span class="dot">.</span></span>
+        </a>
+        <i class='bx bx-menu' id="menu-icon"></i>
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <a href="tel:+8801581511905" class="call-btn">
+            <i class='bx bxs-phone-call'></i> <span class="phone-text">+880 1581 511905</span>
+        </a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero hidden" id="home">
+        <div class="hero-content">
+            <h3 class="fade-in">Welcome to my digital realm</h3>
+            <h1 class="slide-up">Md Mozzam Hossain Rasel</h1>
+            <h3 class="slide-up delay-1">I am a <span class="typing-text"></span></h3>
+            <p class="fade-in delay-2">Delivering secure, scalable, and high-performance digital solutions built on trust and transparency. Partner with me for 100% commitment, reliable support, and guaranteed business growth.</p>
+            
+            <div class="social-icons fade-in delay-2">
+                <a href="https://www.linkedin.com/in/md-mozzam-hossain-rasel-39554128a/" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://github.com/Rasel5025" target="_blank"><i class='bx bxl-github'></i></a>
+                <a href="https://skillparadox.com" target="_blank"><i class='bx bx-globe'></i></a>
+            </div>
+
+            <a href="#contact" class="btn slide-up delay-3">Hire Me</a>
+            <a href="#projects" class="btn btn-secondary slide-up delay-3">View Work</a>
+        </div>
+        
+        <div class="hero-img fade-in delay-2">
+            <div class="img-box">
+                <img src="C:/Users/USER/.gemini/antigravity-ide/brain/6fe4cacb-e6a9-4f48-be4c-5e0a339772ce/.user_uploaded/media_1788281975540.jpg" alt="Profile Avatar" class="profile-avatar">
+            </div>
+        </div>
+    </section>
+
+    <!-- Counters Section -->
+    <section class="counters hidden" id="counters">
+        <div class="glass-card counter-wrapper">
+            <div class="counter-box">
+                <i class='bx bx-briefcase'></i>
+                <h3 class="number" data-target="5">0</h3>
+                <p>Years Experience</p>
+            </div>
+            <div class="counter-box">
+                <i class='bx bx-check-shield'></i>
+                <h3 class="number" data-target="120">0</h3>
+                <p>Projects Completed</p>
+            </div>
+            <div class="counter-box">
+                <i class='bx bx-smile'></i>
+                <h3 class="number" data-target="98">0</h3>
+                <p>Happy Clients</p>
+            </div>
+            <div class="counter-box">
+                <i class='bx bx-coffee'></i>
+                <h3 class="number" data-target="1500">0</h3>
+                <p>Cups of Coffee</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about hidden" id="about">
+        <div class="about-img fade-in delay-2 tilt-card">
+            <!-- Mobile Frame -->
+            <div class="mobile-frame">
+                <div class="mobile-notch"></div>
+                <div class="mobile-screen">
+                    <div class="chat-header">
+                        <img src="profile.jpg" onerror="this.src='https://ui-avatars.com/api/?name=Mozzam&background=0D8ABC&color=fff'" alt="Profile">
+                        <div class="chat-title">
+                            <h4>Mozzam AI</h4>
+                            <span>Online</span>
+                        </div>
+                        <i class='bx bx-dots-vertical-rounded'></i>
+                    </div>
+                    <div class="chat-body" id="chatBody">
+                        <!-- Chat bubbles will be injected via JS -->
+                    </div>
+                    <div class="chat-input-area">
+                        <div class="chat-input">Type a message...</div>
+                        <div class="send-btn"><i class='bx bx-send'></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="about-content">
+            <h2 class="heading">Discover <span>My Story</span></h2>
+            <h3 class="sub-heading">Crafting Next-Gen Solutions across Web, Apps & AI.</h3>
+            <p>I am a passionate software developer specializing in building <strong>Web platforms, Mobile Apps, Custom Software, and AI Solutions</strong>. My focus is on writing clean code, crafting seamless user experiences, and bridging the gap between elegant design and complex functionality.</p>
+            <p>From dynamic enterprise systems to intelligent AI integrations, I turn visionary ideas into reality. Let's build the future together.</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services hidden" id="services">
+        <h2 class="heading">Premium <span>Services</span></h2>
+        <div class="services-container">
+            <div class="glass-card service-box tilt-card" onclick="openModal('web')">
+                <div class="icon-wrapper"><i class='bx bx-window-alt'></i></div>
+                <h3>Web Development</h3>
+                <p>High-end corporate websites, landing pages, and web applications built for speed and conversion.</p>
+                <a href="javascript:void(0)" class="read-more">View Details <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+            <div class="glass-card service-box tilt-card" onclick="openModal('app')">
+                <div class="icon-wrapper"><i class='bx bx-mobile'></i></div>
+                <h3>App Development</h3>
+                <p>Native-like cross-platform mobile applications for iOS and Android with seamless UX.</p>
+                <a href="javascript:void(0)" class="read-more">View Details <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+            <div class="glass-card service-box tilt-card" onclick="openModal('ai')">
+                <div class="icon-wrapper"><i class='bx bx-brain'></i></div>
+                <h3>AI Development</h3>
+                <p>Smart chatbots, predictive models, and custom AI integrations to automate your business.</p>
+                <a href="javascript:void(0)" class="read-more">View Details <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+            <div class="glass-card service-box tilt-card" onclick="openModal('ecommerce')">
+                <div class="icon-wrapper"><i class='bx bx-shopping-bag'></i></div>
+                <h3>E-Commerce</h3>
+                <p>Robust online stores with secure payment gateways and advanced inventory management.</p>
+                <a href="javascript:void(0)" class="read-more">View Details <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+            <div class="glass-card service-box tilt-card" onclick="openModal('software')">
+                <div class="icon-wrapper"><i class='bx bx-code-block'></i></div>
+                <h3>Custom Software</h3>
+                <p>Bespoke software solutions and enterprise systems designed to optimize your business operations.</p>
+                <a href="javascript:void(0)" class="read-more">View Details <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+        </div>
+
+        <!-- Trusted Tech Marquee -->
+        <div class="tech-marquee fade-in delay-1">
+            <div class="marquee-content">
+                <i class='bx bxl-react'></i> <span>React.js</span>
+                <i class='bx bxl-nodejs'></i> <span>Node.js</span>
+                <i class='bx bxl-python'></i> <span>Python</span>
+                <i class='bx bxl-aws'></i> <span>AWS</span>
+                <i class='bx bxl-firebase'></i> <span>Firebase</span>
+                <i class='bx bxl-mongodb'></i> <span>MongoDB</span>
+                <i class='bx bxl-tailwind-css'></i> <span>Tailwind</span>
+                <!-- Duplicate for infinite scroll -->
+                <i class='bx bxl-react'></i> <span>React.js</span>
+                <i class='bx bxl-nodejs'></i> <span>Node.js</span>
+                <i class='bx bxl-python'></i> <span>Python</span>
+                <i class='bx bxl-aws'></i> <span>AWS</span>
+                <i class='bx bxl-firebase'></i> <span>Firebase</span>
+                <i class='bx bxl-mongodb'></i> <span>MongoDB</span>
+                <i class='bx bxl-tailwind-css'></i> <span>Tailwind</span>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Experience Timeline Section -->
+    <section class="experience hidden" id="experience">
+        <h2 class="heading">My <span>Journey</span></h2>
+        <div class="timeline">
+            <!-- Scroll Progress Line -->
+            <div class="timeline-progress" id="timelineProgress"></div>
+            
+            <!-- Step 1: 2020 -->
+            <div class="timeline-item left hidden slide-up">
+                <div class="timeline-content glass-card tilt-card">
+                    <div class="date">2020</div>
+                    <div class="icon-box"><i class='bx bxs-graduation'></i></div>
+                    <h3>SSC Completed</h3>
+                    <h4>Secondary School Certificate</h4>
+                    <p>Successfully completed my SSC, laying the foundational stone of my educational journey and sparking my interest in technology.</p>
+                </div>
+            </div>
+
+            <!-- Step 2: 2022 -->
+            <div class="timeline-item right hidden slide-up">
+                <div class="timeline-content glass-card tilt-card">
+                    <div class="date">2022</div>
+                    <div class="icon-box"><i class='bx bx-trending-up'></i></div>
+                    <h3>Digital Marketing</h3>
+                    <h4>Career Beginning</h4>
+                    <p>Started my professional journey in the digital space by working in Digital Marketing. Learned the core of online business, SEO, and audience targeting.</p>
+                </div>
+            </div>
+
+            <!-- Step 3: 2023 - 2025 -->
+            <div class="timeline-item left hidden slide-up">
+                <div class="timeline-content glass-card tilt-card">
+                    <div class="date">2023 - 2025</div>
+                    <div class="icon-box"><i class='bx bx-code-block'></i></div>
+                    <h3>Web Development</h3>
+                    <h4>Frontend & Backend</h4>
+                    <p>Transitioned fully into Web Development. Mastered modern frameworks and built responsive, dynamic web applications for various clients.</p>
+                </div>
+            </div>
+
+            <!-- Step 4: 2021 - 2024 -->
+            <div class="timeline-item right hidden slide-up">
+                <div class="timeline-content glass-card tilt-card">
+                    <div class="date">2021 - 2024</div>
+                    <div class="icon-box"><i class='bx bxs-institution'></i></div>
+                    <h3>Diploma in Engineering</h3>
+                    <h4>Daffodil Polytechnic Institute</h4>
+                    <p>Successfully completed my Diploma graduation, gaining strong technical and practical knowledge in computer science and software engineering.</p>
+                </div>
+            </div>
+
+            <!-- Step 5: 2025 - Present -->
+            <div class="timeline-item left hidden slide-up">
+                <div class="timeline-content glass-card tilt-card">
+                    <div class="date">2025 - Present</div>
+                    <div class="icon-box"><i class='bx bxs-book-reader'></i></div>
+                    <h3>B.Sc. in Computer Science</h3>
+                    <h4>Current Student</h4>
+                    <p>Started my B.Sc. degree to deepen my academic knowledge in advanced computing, algorithms, and software architecture.</p>
+                </div>
+            </div>
+
+            <!-- Step 6: 2026 (Future/Current) -->
+            <div class="timeline-item right hidden slide-up">
+                <div class="timeline-content glass-card tilt-card">
+                    <div class="date">2026</div>
+                    <div class="icon-box"><i class='bx bx-bot'></i></div>
+                    <h3>App & AI Development</h3>
+                    <h4>Next-Gen Technologies</h4>
+                    <p>Expanding my expertise into App Development and Artificial Intelligence. Building smart mobile apps and integrating AI models into modern applications.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects hidden" id="projects">
+        <h2 class="heading">Featured <span>Masterpieces</span></h2>
+        <div class="projects-container">
+            <!-- Project 1 -->
+            <div class="glass-card project-card tilt-card">
+                <img src="C:/Users/USER/.gemini/antigravity-ide/brain/6fe4cacb-e6a9-4f48-be4c-5e0a339772ce/ventagebd_1788286600802.jpg" alt="Building Construction" class="project-img">
+                <div class="project-info">
+
+                    <h3>Building Construction</h3>
+                    <p>A professional and robust website for a construction agency, featuring interactive service showcases and project galleries.</p>
+                    <a href="https://ventagebd.com/" target="_blank" class="btn-small"><i class='bx bx-link-external'></i> Live Demo</a>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="glass-card project-card tilt-card">
+                <img src="C:/Users/USER/.gemini/antigravity-ide/brain/6fe4cacb-e6a9-4f48-be4c-5e0a339772ce/codezentro_1788286624074.jpg" alt="Codezentro" class="project-img">
+                <div class="project-info">
+
+                    <h3>Codezentro</h3>
+                    <p>A modern and highly interactive digital agency platform built with advanced frameworks and smooth scroll animations.</p>
+                    <a href="https://code-zentro.netlify.app/" target="_blank" class="btn-small"><i class='bx bx-link-external'></i> Live Demo</a>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="glass-card project-card tilt-card">
+                <img src="C:/Users/USER/.gemini/antigravity-ide/brain/6fe4cacb-e6a9-4f48-be4c-5e0a339772ce/lms_course_1788286638840.jpg" alt="LMS Course" class="project-img">
+                <div class="project-info">
+
+                    <h3>LMS & Course Website</h3>
+                    <p>A comprehensive Learning Management System (CodexLabBD) offering online courses, secure enrollment, and progress tracking.</p>
+                    <a href="https://www.codexlabbd.com/" target="_blank" class="btn-small"><i class='bx bx-link-external'></i> Live Demo</a>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="glass-card project-card tilt-card">
+                <img src="C:/Users/USER/.gemini/antigravity-ide/brain/6fe4cacb-e6a9-4f48-be4c-5e0a339772ce/etuition_1788286656331.jpg" alt="E-Tuition BD" class="project-img">
+                <div class="project-info">
+
+                    <h3>E-Tuition-BD</h3>
+                    <p>An interactive e-learning and tuition platform connecting students with expert tutors across Bangladesh in real-time.</p>
+                    <a href="https://e-tuition-bd-c38ed.web.app/" target="_blank" class="btn-small"><i class='bx bx-link-external'></i> Live Demo</a>
+                </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="glass-card project-card tilt-card">
+                <img src="C:/Users/USER/.gemini/antigravity-ide/brain/6fe4cacb-e6a9-4f48-be4c-5e0a339772ce/musketeers_idea_mockup_1788288799740.jpg" alt="Musketeers Idea" class="project-img">
+                <div class="project-info">
+
+                    <h3>Musketeers Idea</h3>
+                    <p>An innovative digital agency platform delivering cutting-edge solutions, creative branding, and premium web experiences.</p>
+                    <a href="https://musketeersidea.com/#" target="_blank" class="btn-small"><i class='bx bx-link-external'></i> Live Demo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact hidden" id="contact">
+        <h2 class="heading">Let's <span>Connect</span></h2>
+        <div class="contact-wrapper">
+
+            <div class="contact-info glass-card fade-in delay-2">
+                <h3>Contact Information</h3>
+                <p>Ready to start your next big project? Get in touch with me today!</p>
+                <div class="info-item">
+                    <i class='bx bx-envelope'></i>
+                    <p>mdmozzamhossainrasel@gmail.com</p>
+                </div>
+                <div class="info-item">
+                    <i class='bx bx-phone'></i>
+                    <p>+880 1581 511905</p>
+                </div>
+                <div class="info-item">
+                    <i class='bx bx-map'></i>
+                    <p>Dhaka, Demra</p>
+                </div>
+            </div>
+            <form action="#" class="glass-card contact-form">
+                <div class="input-box">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <div class="input-box">
+                    <input type="text" placeholder="Phone Number">
+                    <input type="text" placeholder="Subject" required>
+                </div>
+                <textarea name="" id="" cols="30" rows="6" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message <i class='bx bx-send'></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Premium Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <div class="logo-svg-wrapper">
+                        <svg viewBox="0 0 100 100" class="premium-logo-svg">
+                            <polygon points="50,5 90,25 90,75 50,95 10,75 10,25" fill="none" stroke="rgba(0, 230, 255, 0.1)" stroke-width="2" />
+                            <polygon points="50,5 90,25 90,75 50,95 10,75 10,25" fill="none" stroke="url(#grad2)" stroke-width="3" stroke-dasharray="150" stroke-dashoffset="0">
+                                <animate attributeName="stroke-dashoffset" values="300;0" dur="4s" repeatCount="indefinite" linear/>
+                            </polygon>
+                            <path d="M30,70 L30,40 L50,60 L70,40 L70,70" fill="none" stroke="url(#grad1)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+                            <circle cx="50" cy="22" r="4" fill="#00e6ff">
+                                <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite" />
+                            </circle>
+                        </svg>
+                    </div>
+                    <span class="logo-text">Mozzam<span class="dot">.</span></span>
+                </a>
+                <p class="footer-desc">Delivering secure, scalable, and high-performance digital solutions built on trust and transparency. Partner with me for 100% commitment, reliable support, and guaranteed business growth.</p>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/md-mozzam-hossain-rasel-39554128a/" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                    <a href="https://github.com/Rasel5025" target="_blank"><i class='bx bxl-github'></i></a>
+                    <a href="https://skillparadox.com" target="_blank"><i class='bx bx-globe'></i></a>
+                    <a href="https://wa.me/8801581511905" target="_blank"><i class='bx bxl-whatsapp'></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home"><i class='bx bx-chevron-right'></i> Home</a></li>
+                    <li><a href="#about"><i class='bx bx-chevron-right'></i> About</a></li>
+                    <li><a href="#services"><i class='bx bx-chevron-right'></i> Services</a></li>
+                    <li><a href="#projects"><i class='bx bx-chevron-right'></i> Projects</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact Info</h3>
+                <p><i class='bx bx-map'></i> Dhaka, Demra</p>
+                <p><i class='bx bx-phone'></i> +880 1581 511905</p>
+                <p><i class='bx bx-envelope'></i> mdmozzamhossainrasel@gmail.com</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Md Mozzam Hossain Rasel. All Rights Reserved.</p>
+            <div class="footer-iconTop">
+                <a href="#home" aria-label="Scroll to top"><i class='bx bx-up-arrow-alt'></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Full-Screen Service Modal -->
+    <div class="service-modal" id="serviceModal">
+        <div class="modal-content glass-card">
+            <i class='bx bx-x close-modal' onclick="closeModal()"></i>
+            
+            <div class="modal-header">
+                <div class="modal-icon"><i class='bx bx-code-alt' id="modalIcon"></i></div>
+                <h2 id="modalTitle">Service Title</h2>
+            </div>
+            
+            <div class="modal-body">
+                <p id="modalDesc" class="modal-desc">Detailed description goes here.</p>
+                
+                <h3 class="features-heading">What you get:</h3>
+                <ul class="modal-features" id="modalFeatures">
+                    <!-- Features will be injected via JS -->
+                </ul>
+                
+                <div class="modal-cta">
+                    <p class="cta-text">Ready to transform your business?</p>
+                    <a href="https://www.linkedin.com/in/md-mozzam-hossain-rasel-39554128a/" target="_blank" class="btn order-btn" onclick="closeModal()">Order Now <i class='bx bx-rocket'></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
