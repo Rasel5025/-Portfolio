@@ -8,13 +8,16 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <!-- Boxicons for modern icons -->
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
     <!-- Custom CSS -->
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <!-- Particle Canvas Background -->
+    <canvas id="bg-canvas"></canvas>
+
     <!-- Custom Cursor -->
     <div class="cursor-dot"></div>
     <div class="cursor-outline"></div>
@@ -63,12 +66,13 @@
             <a href="#home" class="active">Home</a>
             <a href="#about">About</a>
             <a href="#services">Services</a>
+            <a href="#skills">Skills</a>
             <a href="#experience">Experience</a>
             <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
         </nav>
-        <a href="tel:+8801581511905" class="call-btn">
-            <i class='bx bxs-phone-call'></i> <span class="phone-text">+880 1581 511905</span>
+        <a href="https://wa.me/8801581511905" target="_blank" class="call-btn whatsapp-btn">
+            <i class='bx bxl-whatsapp'></i>
         </a>
     </header>
 
@@ -131,7 +135,9 @@
                 <div class="mobile-notch"></div>
                 <div class="mobile-screen">
                     <div class="chat-header">
-                        <img src="profile.jpg" onerror="this.src='https://ui-avatars.com/api/?name=Mozzam&background=0D8ABC&color=fff'" alt="Profile">
+                        <div class="ai-avatar-glow">
+                            <i class='bx bx-bot'></i>
+                        </div>
                         <div class="chat-title">
                             <h4>Mozzam AI</h4>
                             <span>Online</span>
@@ -214,7 +220,66 @@
         </div>
     </section>
 
-
+    <!-- Skills Section -->
+    <section class="skills hidden" id="skills">
+        <h2 class="heading">My <span>Technical Arsenal</span></h2>
+        <div class="skills-container">
+            <div class="skill-box glass-card tilt-card">
+                <div class="skill-info">
+                    <span class="skill-name"><i class='bx bx-code-alt'></i> Web Development (HTML / CSS / JS / React)</span>
+                    <span class="skill-percent">95%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 95%;"></div>
+                </div>
+            </div>
+            <div class="skill-box glass-card tilt-card">
+                <div class="skill-info">
+                    <span class="skill-name"><i class='bx bx-mobile-alt'></i> App Development (Flutter / React Native)</span>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 85%;"></div>
+                </div>
+            </div>
+            <div class="skill-box glass-card tilt-card">
+                <div class="skill-info">
+                    <span class="skill-name"><i class='bx bxl-figma'></i> UI/UX Design (Figma)</span>
+                    <span class="skill-percent">90%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 90%;"></div>
+                </div>
+            </div>
+            <div class="skill-box glass-card tilt-card">
+                <div class="skill-info">
+                    <span class="skill-name"><i class='bx bx-bot'></i> Automation & AI Developer (LLM)</span>
+                    <span class="skill-percent">90%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 90%;"></div>
+                </div>
+            </div>
+            <div class="skill-box glass-card tilt-card">
+                <div class="skill-info">
+                    <span class="skill-name"><i class='bx bx-data'></i> Databases (PostgreSQL / Supabase / MySQL / MongoDB / Firebase)</span>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 85%;"></div>
+                </div>
+            </div>
+            <div class="skill-box glass-card tilt-card">
+                <div class="skill-info">
+                    <span class="skill-name"><i class='bx bx-trending-up'></i> SEO & Digital Marketing</span>
+                    <span class="skill-percent">95%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 95%;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- Experience Timeline Section -->
     <section class="experience hidden" id="experience">
@@ -302,7 +367,7 @@
                 <div class="project-info">
 
                     <h3>Building Construction</h3>
-                    <p>A professional and robust website for a construction agency, featuring interactive service showcases and project galleries.</p>
+                    <p>Robust construction agency website with interactive showcases and galleries.</p>
                     <a href="https://ventagebd.com/" target="_blank" class="btn-small"><i class='bx bx-link-external'></i> Live Demo</a>
                 </div>
             </div>
@@ -313,7 +378,7 @@
                 <div class="project-info">
 
                     <h3>Codezentro</h3>
-                    <p>A modern and highly interactive digital agency platform built with advanced frameworks and smooth scroll animations.</p>
+                    <p>Modern digital agency platform featuring advanced frameworks and smooth animations.</p>
                     <a href="https://code-zentro.netlify.app/" target="_blank" class="btn-small"><i class='bx bx-link-external'></i> Live Demo</a>
                 </div>
             </div>
@@ -324,7 +389,7 @@
                 <div class="project-info">
 
                     <h3>LMS & Course Website</h3>
-                    <p>A comprehensive Learning Management System (CodexLabBD) offering online courses, secure enrollment, and progress tracking.</p>
+                    <p>Comprehensive e-learning system with online courses, enrollment, and progress tracking.</p>
                     <a href="https://www.codexlabbd.com/" target="_blank" class="btn-small"><i class='bx bx-link-external'></i> Live Demo</a>
                 </div>
             </div>
@@ -335,7 +400,7 @@
                 <div class="project-info">
 
                     <h3>E-Tuition-BD</h3>
-                    <p>An interactive e-learning and tuition platform connecting students with expert tutors across Bangladesh in real-time.</p>
+                    <p>Interactive e-learning platform connecting students with expert tutors across Bangladesh.</p>
                     <a href="https://e-tuition-bd-c38ed.web.app/" target="_blank" class="btn-small"><i class='bx bx-link-external'></i> Live Demo</a>
                 </div>
             </div>
@@ -346,7 +411,7 @@
                 <div class="project-info">
 
                     <h3>Musketeers Idea</h3>
-                    <p>An innovative digital agency platform delivering cutting-edge solutions, creative branding, and premium web experiences.</p>
+                    <p>Innovative digital agency delivering cutting-edge solutions and premium web experiences.</p>
                     <a href="https://musketeersidea.com/#" target="_blank" class="btn-small"><i class='bx bx-link-external'></i> Live Demo</a>
                 </div>
             </div>
@@ -467,6 +532,12 @@
                 </div>
             </div>
         </div>
+    </div>
+    <!-- Floating Chat Widget -->
+    <div class="floating-chat-widget">
+        <a href="https://wa.me/8801581511905" target="_blank" class="chat-btn" title="Send a Direct Message">
+            <i class='bx bx-message-rounded-dots'></i>
+        </a>
     </div>
 
     <!-- Custom Script -->

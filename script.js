@@ -282,14 +282,16 @@ window.addEventListener('click', (e) => {
 // --- Chat UI Animation (Mobile Mockup) --- //
 const chatBody = document.getElementById('chatBody');
 const chatSequence = [
-    { sender: 'user', text: 'Hey Mozzam! Tell me about yourself. 🚀' },
-    { sender: 'bot', text: 'Hi! 👋 My journey started in 2020 (SSC). Then I explored Digital Marketing in 2022.' },
-    { sender: 'user', text: 'That’s cool! What about Web & Apps?' },
-    { sender: 'bot', text: 'I dove deep into Web Development (2023-2025). For 2026, my focus is App & AI Development! 🤖' },
-    { sender: 'user', text: 'What about your formal education? 🎓' },
-    { sender: 'bot', text: 'I completed my Diploma from Daffodil Polytechnic in 2024. Now, I am a running B.Sc student (Started in 2025)!' },
+    { sender: 'user', text: 'Hey Mozzam! What kind of services do you offer? 🚀' },
+    { sender: 'bot', text: 'Hi! 👋 I offer a full range of premium digital services to help your business grow.' },
+    { sender: 'user', text: 'That sounds great! Can you design and build my website?' },
+    { sender: 'bot', text: 'Absolutely! I specialize in stunning Web Design, Web Development, and engaging UI/UX. 💻' },
+    { sender: 'user', text: 'Do you also build mobile apps?' },
+    { sender: 'bot', text: 'Yes! I build powerful mobile apps and integrate cutting-edge AI features into them. 🤖' },
+    { sender: 'user', text: 'What about marketing and graphics?' },
+    { sender: 'bot', text: 'I have you covered! I provide expert SEO, Digital Marketing, and high-end Graphics Design. 🎨' },
     { sender: 'user', text: 'Awesome! Let’s build something together.' },
-    { sender: 'bot', text: 'Absolutely! Let’s create next-gen solutions. 💻' }
+    { sender: 'bot', text: 'I am ready when you are! Let’s create next-gen solutions. ✨' }
 ];
 
 let currentChatIndex = 0;
@@ -374,3 +376,75 @@ if (timelineSection && timelineProgress) {
         }
     });
 }
+
+// --- Particle Background Animation --- //
+const canvas = document.getElementById('bg-canvas');
+if (canvas) {
+    const ctx = canvas.getContext('2d');
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+
+    let particlesArray;
+
+    class Particle {
+        constructor(x, y, directionX, directionY, size, color) {
+            this.x = x;
+            this.y = y;
+            this.directionX = directionX;
+            this.directionY = directionY;
+            this.size = size;
+            this.color = color;
+        }
+        draw() {
+            ctx.beginPath();
+            ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2, false);
+            ctx.fillStyle = this.color;
+            ctx.fill();
+        }
+        update() {
+            if (this.x > canvas.width || this.x < 0) {
+                this.directionX = -this.directionX;
+            }
+            if (this.y > canvas.height || this.y < 0) {
+                this.directionY = -this.directionY;
+            }
+            this.x += this.directionX;
+            this.y += this.directionY;
+            this.draw();
+        }
+    }
+
+    function init() {
+        particlesArray = [];
+        let numberOfParticles = (canvas.height * canvas.width) / 12000;
+        for (let i = 0; i < numberOfParticles; i++) {
+            let size = (Math.random() * 2) + 0.5;
+            let x = (Math.random() * ((innerWidth - size * 2) - (size * 2)) + size * 2);
+            let y = (Math.random() * ((innerHeight - size * 2) - (size * 2)) + size * 2);
+            let directionX = (Math.random() * 0.4) - 0.2;
+            let directionY = (Math.random() * 0.4) - 0.2;
+            let color = 'rgba(0, 230, 255, 0.4)';
+            
+            particlesArray.push(new Particle(x, y, directionX, directionY, size, color));
+        }
+    }
+
+    function animate() {
+        requestAnimationFrame(animate);
+        ctx.clearRect(0, 0, innerWidth, innerHeight);
+        
+        for (let i = 0; i < particlesArray.length; i++) {
+            particlesArray[i].update();
+        }
+    }
+
+    window.addEventListener('resize', () => {
+        canvas.width = innerWidth;
+        canvas.height = innerHeight;
+        init();
+    });
+
+    init();
+    animate();
+}
+
